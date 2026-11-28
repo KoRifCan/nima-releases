@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 73,
+  "revision": 74,
   "enabled": true,
-  "updatedAt": "2026-11-28T13:38:01.271202Z",
+  "updatedAt": "2026-11-28T13:39:35.392060Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -16,7 +16,7 @@
       "dismissible": true,
       "enabled": true,
       "createdAt": "2026-11-28T13:37:26.614959Z",
-      "updatedAt": "2026-11-28T13:38:01.270969Z"
+      "updatedAt": "2026-11-28T13:39:35.392054Z"
     },
     {
       "id": "ann-20261127-masukan-anda-untuk-nima",
