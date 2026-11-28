@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 76,
+  "revision": 77,
   "enabled": true,
-  "updatedAt": "2026-11-28T13:43:04.866165Z",
+  "updatedAt": "2026-11-28T13:43:32.894913Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -32,19 +32,6 @@
       "enabled": true,
       "createdAt": "2026-11-28T13:40:03.477533Z",
       "updatedAt": "2026-11-28T13:40:35.770994Z"
-    },
-    {
-      "id": "ann-20261128-pengumuman",
-      "title": "Test 47",
-      "body": "Test 47",
-      "priority": "info",
-      "channels": [],
-      "minBuild": 47,
-      "pinned": true,
-      "dismissible": true,
-      "enabled": true,
-      "createdAt": "2026-11-28T13:37:26.614959Z",
-      "updatedAt": "2026-11-28T13:39:35.392054Z"
     },
     {
       "id": "ann-20261127-masukan-anda-untuk-nima",
