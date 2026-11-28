@@ -1,26 +1,10 @@
 {
   "schema": 1,
-  "revision": 83,
+  "revision": 84,
   "enabled": true,
-  "updatedAt": "2026-11-28T20:24:43.533814Z",
+  "updatedAt": "2026-11-28T20:25:38.361102Z",
   "updatedBy": "KoRifCan",
   "announcements": [
-    {
-      "id": "ann-20261128-pemeliharaan-layanan-terjadwal-2",
-      "title": "Test 49",
-      "body": "NIMA akan menjalani pemeliharaan pada [tanggal, pukul] selama sekitar [durasi]. Selama proses ini sebagian data mungkin tidak dapat diperbarui. Simpan pekerjaan Anda dan coba lagi setelah pemeliharaan selesai.",
-      "titleEn": "Scheduled maintenance",
-      "bodyEn": "NIMA will undergo maintenance on [date, time] for about [duration]. Some data may not update during this window. Save your work and try again afterwards.",
-      "priority": "warning",
-      "channels": [],
-      "minBuild": 49,
-      "publishAt": "2026-11-28T20:24:43.533802Z",
-      "pinned": true,
-      "dismissible": true,
-      "enabled": true,
-      "createdAt": "2026-11-28T20:23:34.809522Z",
-      "updatedAt": "2026-11-28T20:24:43.533802Z"
-    },
     {
       "id": "ann-20261128-pemeliharaan-layanan-terjadwal",
       "title": "Pemeliharaan layanan terjadwal",
