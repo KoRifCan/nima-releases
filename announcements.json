@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 81,
+  "revision": 82,
   "enabled": true,
-  "updatedAt": "2026-11-28T20:23:47.841260Z",
+  "updatedAt": "2026-11-28T20:24:23.511622Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -16,9 +16,9 @@
       "minBuild": 49,
       "pinned": true,
       "dismissible": true,
-      "enabled": true,
+      "enabled": false,
       "createdAt": "2026-11-28T20:23:34.809522Z",
-      "updatedAt": "2026-11-28T20:23:47.841250Z"
+      "updatedAt": "2026-11-28T20:24:23.511612Z"
     },
     {
       "id": "ann-20261128-pemeliharaan-layanan-terjadwal",
