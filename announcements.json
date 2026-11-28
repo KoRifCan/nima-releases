@@ -1,10 +1,23 @@
 {
   "schema": 1,
-  "revision": 74,
+  "revision": 75,
   "enabled": true,
-  "updatedAt": "2026-11-28T13:39:35.392060Z",
+  "updatedAt": "2026-11-28T13:40:35.771001Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261128-pengumuman-2",
+      "title": "Test 477",
+      "body": "Test 477",
+      "priority": "info",
+      "channels": [],
+      "minBuild": 47,
+      "pinned": false,
+      "dismissible": true,
+      "enabled": true,
+      "createdAt": "2026-11-28T13:40:03.477533Z",
+      "updatedAt": "2026-11-28T13:40:35.770994Z"
+    },
     {
       "id": "ann-20261128-pengumuman",
       "title": "Test 47",
