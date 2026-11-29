@@ -7,30 +7,30 @@
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-11-27T18:00:47.056514Z",
+    "issuedAt": "2026-11-29T03:29:25.062545Z",
     "keyId": "nima-control-2026",
     "leaseHours": 6,
     "message": {
       "en": "This build is no longer supported. Download the latest version to continue.",
-      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan."
+      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan. Josjis. 🤘🏻🤘🏻🤘🏻"
     },
     "mode": "update_required",
     "reason": "UPDATE-REQUIRED",
-    "revision": 36,
+    "revision": 37,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
       "maxBuild": null,
-      "minBuild": 43
+      "minBuild": 50
     },
     "title": {
       "en": "A NIMA update is required",
-      "id": "Pembaruan NIMA diperlukan"
+      "id": "Pembaruan NIMA diperlukan, Bismillah semoga kali ini ke fix."
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "VuVrf1epizDQTzDq1nKn8SNj4MUgkkNzk6XBFI0gM11ZTxRpUqp9B5MwF6pqGh4l6pVdNpRfJRM3wBeoPE7zDg"
+    "value": "PuQ9a2WZ3FzvAUIJPBSyiN6JQXr_Z81KtElW4y11gSwfsdaYB5YXgQz0shdTMNq9PFtOGxaZdKwFc_cyLrpjAQ"
   }
 }
