@@ -1,10 +1,23 @@
 {
   "schema": 1,
-  "revision": 90,
+  "revision": 91,
   "enabled": true,
-  "updatedAt": "2026-11-29T03:38:07.509720Z",
+  "updatedAt": "2026-11-30T17:45:19.246983Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261130-pengumuman",
+      "title": "Test Notifikasi Versi 53",
+      "body": "Test Notifikasi Versi 53",
+      "priority": "info",
+      "channels": [],
+      "minBuild": 0,
+      "pinned": true,
+      "dismissible": false,
+      "enabled": true,
+      "createdAt": "2026-11-30T17:44:47.337487Z",
+      "updatedAt": "2026-11-30T17:45:19.246968Z"
+    },
     {
       "id": "ann-20261127-masukan-anda-untuk-nima",
       "title": "Masukan Anda untuk NIMA",
