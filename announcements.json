@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 96,
+  "revision": 97,
   "enabled": true,
-  "updatedAt": "2026-12-01T10:36:20.140541Z",
+  "updatedAt": "2026-12-01T10:36:34.171652Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -15,10 +15,10 @@
       "channels": [],
       "minBuild": 0,
       "pinned": true,
-      "dismissible": true,
-      "enabled": false,
+      "dismissible": false,
+      "enabled": true,
       "createdAt": "2026-12-01T10:34:40.251880Z",
-      "updatedAt": "2026-12-01T10:36:20.140530Z"
+      "updatedAt": "2026-12-01T10:36:34.171642Z"
     },
     {
       "id": "ann-20261127-masukan-anda-untuk-nima",
