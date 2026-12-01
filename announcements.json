@@ -1,10 +1,23 @@
 {
   "schema": 1,
-  "revision": 97,
+  "revision": 98,
   "enabled": true,
-  "updatedAt": "2026-12-01T10:36:34.171652Z",
+  "updatedAt": "2026-12-01T18:00:21.931763Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261201-pengumuman",
+      "title": "NASRUL JEMBOT",
+      "body": "Taek",
+      "priority": "info",
+      "channels": [],
+      "minBuild": 0,
+      "pinned": true,
+      "dismissible": true,
+      "enabled": true,
+      "createdAt": "2026-12-01T18:00:01.736452Z",
+      "updatedAt": "2026-12-01T18:00:21.931751Z"
+    },
     {
       "id": "ann-20261201-pemeliharaan-layanan-terjadwal",
       "title": "Pemeliharaan layanan terjadwal, penambahan beberapa fitur dan perbaikan beberapa akses.",
