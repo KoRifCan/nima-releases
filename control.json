@@ -7,30 +7,30 @@
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-11-29T03:29:25.062545Z",
+    "issuedAt": "2026-12-03T09:02:13.516291Z",
     "keyId": "nima-control-2026",
     "leaseHours": 6,
     "message": {
       "en": "This build is no longer supported. Download the latest version to continue.",
-      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan. Josjis. 🤘🏻🤘🏻🤘🏻"
+      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan."
     },
     "mode": "update_required",
     "reason": "UPDATE-REQUIRED",
-    "revision": 37,
+    "revision": 38,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
       "maxBuild": null,
-      "minBuild": 50
+      "minBuild": 62
     },
     "title": {
       "en": "A NIMA update is required",
-      "id": "Pembaruan NIMA diperlukan, Bismillah semoga kali ini ke fix."
+      "id": "Pembaruan NIMA diperlukan. NEW FITUR ABSENSI OTOMATIS. Fix Auto Koordinat Site Max 5%."
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "PuQ9a2WZ3FzvAUIJPBSyiN6JQXr_Z81KtElW4y11gSwfsdaYB5YXgQz0shdTMNq9PFtOGxaZdKwFc_cyLrpjAQ"
+    "value": "UEkUBmoEdS2xIqqf12bpLjMm8gZjPyO5bNLdMyjfCQXmL53pU6aiwm8skTBDfErNP2hpGtArhWXXIZbAkRpgAg"
   }
 }
