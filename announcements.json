@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "revision": 100,
+  "revision": 101,
   "enabled": true,
-  "updatedAt": "2026-12-03T09:00:48.257440Z",
+  "updatedAt": "2026-12-07T02:15:25.970995Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261207-pemeliharaan-layanan-terjadwal",
+      "title": "Pemeliharaan layanan terjadwal, Perbaikan informasi Mass Problem.",
+      "body": "NIMA akan menjalani pemeliharaan pada tanggal 7 Desember di jam 09:15 sampai selesai. Selama proses ini sebagian data mungkin tidak dapat diperbarui. Simpan pekerjaan Anda dan coba lagi setelah pemeliharaan selesai.",
+      "titleEn": "Scheduled maintenance",
+      "bodyEn": "NIMA will undergo maintenance. Some data may not update during this window. Save your work and try again afterwards.",
+      "priority": "warning",
+      "channels": [],
+      "minBuild": 0,
+      "pinned": true,
+      "dismissible": true,
+      "enabled": true,
+      "createdAt": "2026-12-07T02:14:14.780125Z",
+      "updatedAt": "2026-12-07T02:15:25.970982Z"
+    },
     {
       "id": "ann-20261127-masukan-anda-untuk-nima",
       "title": "Masukan Anda untuk NIMA",
