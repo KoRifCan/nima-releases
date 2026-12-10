@@ -7,7 +7,7 @@
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-12-03T09:02:13.516291Z",
+    "issuedAt": "2026-12-10T17:19:14.700649Z",
     "keyId": "nima-control-2026",
     "leaseHours": 6,
     "message": {
@@ -16,21 +16,21 @@
     },
     "mode": "update_required",
     "reason": "UPDATE-REQUIRED",
-    "revision": 38,
+    "revision": 39,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
       "maxBuild": null,
-      "minBuild": 62
+      "minBuild": 68
     },
     "title": {
       "en": "A NIMA update is required",
-      "id": "Pembaruan NIMA diperlukan. NEW FITUR ABSENSI OTOMATIS. Fix Auto Koordinat Site Max 5%."
+      "id": "Pembaruan NIMA diperlukan."
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "UEkUBmoEdS2xIqqf12bpLjMm8gZjPyO5bNLdMyjfCQXmL53pU6aiwm8skTBDfErNP2hpGtArhWXXIZbAkRpgAg"
+    "value": "SWUKHHImjC0uL681B0f13ZERVsJFrwUbkS3JEnG9kONYgwykQKLrLhORN5JE6va99EGIpiEYOhMeZR5oO3kkBw"
   }
 }
