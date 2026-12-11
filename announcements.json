@@ -1,10 +1,23 @@
 {
   "schema": 1,
-  "revision": 108,
+  "revision": 109,
   "enabled": true,
-  "updatedAt": "2026-12-11T03:31:24.172995Z",
+  "updatedAt": "2026-12-11T07:27:46.355649Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261211-pengumuman",
+      "title": "📢 PENGUMUMAN PEMULIHAN LAYANAN ABSENSI",
+      "body": "Yth. Seluruh Pengguna Aplikasi NIMA,\n\nKami informasikan bahwa saat ini server Absensi MAIA telah kembali normal dan gangguan teknis yang sebelumnya terjadi telah berhasil teratasi.\n\nDengan demikian, layanan absensi kini sudah dapat digunakan kembali secara normal di seluruh wilayah melalui:\n\n- Aplikasi NIMA.\n- Website resmi MAIA.\n\nKami mengimbau seluruh pengguna untuk kembali melakukan absensi seperti biasa sesuai dengan ketentuan yang berlaku.\n\nApabila masih terdapat kendala dalam mengakses layanan absensi, silakan mencoba kembali beberapa saat kemudian.\n\nKami mengucapkan terima kasih atas kesabaran, pengertian, dan kerja sama seluruh pengguna selama proses penanganan gangguan berlangsung.\n\nDemikian informasi ini kami sampaikan.\n\nHormat kami,\nTim Pengelola NIMA",
+      "priority": "info",
+      "channels": [],
+      "minBuild": 0,
+      "pinned": true,
+      "dismissible": false,
+      "enabled": true,
+      "createdAt": "2026-12-11T07:27:14.521487Z",
+      "updatedAt": "2026-12-11T07:27:46.355637Z"
+    },
     {
       "id": "ann-20261210-gangguan-layanan-nima",
       "title": "📢 PENGUMUMAN GANGGUAN LAYANAN ABSENSI",
