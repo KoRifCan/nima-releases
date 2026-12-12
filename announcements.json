@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 109,
+  "revision": 110,
   "enabled": true,
-  "updatedAt": "2026-12-11T07:27:46.355649Z",
+  "updatedAt": "2026-12-12T02:07:29.363752Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -14,9 +14,9 @@
       "minBuild": 0,
       "pinned": true,
       "dismissible": false,
-      "enabled": true,
+      "enabled": false,
       "createdAt": "2026-12-11T07:27:14.521487Z",
-      "updatedAt": "2026-12-11T07:27:46.355637Z"
+      "updatedAt": "2026-12-12T02:07:29.363745Z"
     },
     {
       "id": "ann-20261210-gangguan-layanan-nima",
