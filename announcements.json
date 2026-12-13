@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 114,
+  "revision": 115,
   "enabled": true,
-  "updatedAt": "2026-12-13T17:42:29.443934Z",
+  "updatedAt": "2026-12-13T17:43:37.953949Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -46,12 +46,12 @@
       "publishAt": "2026-12-13T17:42:29.443919Z",
       "pinned": true,
       "dismissible": false,
-      "enabled": true,
+      "enabled": false,
       "actionLabel": "WhatsApp Developer",
       "actionLabelEn": "WhatsApp Developer",
       "actionUrl": "https://wa.me/+6285156200855",
       "createdAt": "2026-11-27T17:54:35.692704Z",
-      "updatedAt": "2026-12-13T17:42:29.443919Z"
+      "updatedAt": "2026-12-13T17:43:37.953940Z"
     }
   ]
 }
