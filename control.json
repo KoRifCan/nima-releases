@@ -7,7 +7,7 @@
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-12-16T07:50:34.454825Z",
+    "issuedAt": "2026-12-16T13:49:25.855780Z",
     "keyId": "nima-control-2026",
     "leaseHours": 168,
     "message": {
@@ -16,12 +16,12 @@
     },
     "mode": "update_required",
     "reason": "UPDATE-REQUIRED",
-    "revision": 42,
+    "revision": 43,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
       "maxBuild": null,
-      "minBuild": 104
+      "minBuild": 105
     },
     "title": {
       "en": "A NIMA update is required",
@@ -31,6 +31,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "rnRiTUW-lY6nhRxJfOHYcoWmlk8Dyr-A5IHKdocCCSFwh8GBv_fh3cREUr4b-OOZKQ_ec8LWrlj4bK8Kl9InBQ"
+    "value": "4O9uTNXo-X7Vo6zaN2BXCYn-9gevcQ9qw5tCdUtO8Zmm-c7RKtaOCkRoRsNohXOGuQR4moMzs71CElCKeibkCg"
   }
 }
