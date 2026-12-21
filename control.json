@@ -2,35 +2,35 @@
   "payload": {
     "flags": {
       "allowExport": false,
-      "allowUpdate": true,
+      "allowUpdate": false,
       "autoResume": false,
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-12-16T13:49:25.855780Z",
+    "issuedAt": "2026-12-21T04:07:11.186263Z",
     "keyId": "nima-control-2026",
     "leaseHours": 168,
     "message": {
-      "en": "This build is no longer supported. Download the latest version to continue.",
-      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan."
+      "en": "We are updating the service. Try again after the estimated completion time.",
+      "id": "Kami sedang memperbarui layanan. Coba lagi setelah waktu perkiraan selesai."
     },
-    "mode": "update_required",
-    "reason": "UPDATE-REQUIRED",
-    "revision": 43,
+    "mode": "maintenance",
+    "reason": "MAINTENANCE",
+    "revision": 44,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
-      "maxBuild": null,
-      "minBuild": 105
+      "maxBuild": 105,
+      "minBuild": 0
     },
     "title": {
-      "en": "A NIMA update is required",
-      "id": "Pembaruan NIMA diperlukan."
+      "en": "NIMA is under maintenance",
+      "id": "NIMA sedang dalam pemeliharaan, Sekarang Pakek Token Njir 😭"
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "4O9uTNXo-X7Vo6zaN2BXCYn-9gevcQ9qw5tCdUtO8Zmm-c7RKtaOCkRoRsNohXOGuQR4moMzs71CElCKeibkCg"
+    "value": "Mf7YeediLUwQDySAhJRXDxUWQjBxuci5sVLQmgdLRMQy8XZSK-JPWZd5QtLBb9S0MWs65ztWHJCMFS3hfS4nAA"
   }
 }
