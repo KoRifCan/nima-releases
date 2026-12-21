@@ -2,35 +2,35 @@
   "payload": {
     "flags": {
       "allowExport": false,
-      "allowUpdate": false,
+      "allowUpdate": true,
       "autoResume": false,
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-12-21T04:20:47.044618Z",
+    "issuedAt": "2026-12-21T09:17:06.482445Z",
     "keyId": "nima-control-2026",
     "leaseHours": 168,
     "message": {
-      "en": "We are updating the service. Try again after the estimated completion time.",
-      "id": "Kami sedang memperbarui layanan. Coba lagi setelah waktu perkiraan selesai."
+      "en": "This build is no longer supported. Download the latest version to continue.",
+      "id": "Build ini sudah tidak didukung. Unduh versi terbaru untuk melanjutkan."
     },
-    "mode": "maintenance",
-    "reason": "MAINTENANCE",
-    "revision": 45,
+    "mode": "update_required",
+    "reason": "UPDATE-REQUIRED",
+    "revision": 46,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
       "maxBuild": 105,
-      "minBuild": 0
+      "minBuild": 31
     },
     "title": {
-      "en": "NIMA is under maintenance",
-      "id": "NIMA sedang dalam pemeliharaan, Sekarang Pakek Kode OTP Njir 😭"
+      "en": "A NIMA update is required",
+      "id": "Pembaruan NIMA diperlukan, Setelah Perbaikan Token OTP MAIA + NISA."
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "HLsqEkGJXVueqVggT-SNp1oES5nRPhqZBwpH_tGYPoa4t-cFZxKmnZ6tQNtZqjTxrz5H-zQgacKObTRXxGzsCg"
+    "value": "3b8-cpG1J2I3rwpUKClzcCQqI2bMk4S4rzH7RVgKXikLRYVOaxX0tQcdqHPl4FwPcG30FV9SCrgXDzOLiZKEBg"
   }
 }
