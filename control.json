@@ -7,7 +7,7 @@
       "revokeSessions": false,
       "wipeLocal": false
     },
-    "issuedAt": "2026-12-21T04:07:11.186263Z",
+    "issuedAt": "2026-12-21T04:20:47.044618Z",
     "keyId": "nima-control-2026",
     "leaseHours": 168,
     "message": {
@@ -16,7 +16,7 @@
     },
     "mode": "maintenance",
     "reason": "MAINTENANCE",
-    "revision": 44,
+    "revision": 45,
     "schema": 1,
     "supportUrl": "https://wa.me/+6285156200855",
     "target": {
@@ -25,12 +25,12 @@
     },
     "title": {
       "en": "NIMA is under maintenance",
-      "id": "NIMA sedang dalam pemeliharaan, Sekarang Pakek Token Njir 😭"
+      "id": "NIMA sedang dalam pemeliharaan, Sekarang Pakek Kode OTP Njir 😭"
     }
   },
   "signature": {
     "alg": "Ed25519",
     "keyId": "nima-control-2026",
-    "value": "Mf7YeediLUwQDySAhJRXDxUWQjBxuci5sVLQmgdLRMQy8XZSK-JPWZd5QtLBb9S0MWs65ztWHJCMFS3hfS4nAA"
+    "value": "HLsqEkGJXVueqVggT-SNp1oES5nRPhqZBwpH_tGYPoa4t-cFZxKmnZ6tQNtZqjTxrz5H-zQgacKObTRXxGzsCg"
   }
 }
