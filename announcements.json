@@ -1,10 +1,29 @@
 {
   "schema": 1,
-  "revision": 116,
+  "revision": 117,
   "enabled": true,
-  "updatedAt": "2026-12-14T02:03:06.878294Z",
+  "updatedAt": "2026-12-21T09:18:51.668715Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261221-pembaruan-nima-tersedia",
+      "title": "Pembaruan NIMA tersedia",
+      "body": "Versi terbaru NIMA sudah tersedia dengan perbaikan dan peningkatan stabilitas. Buka halaman Pembaruan untuk memasangnya.",
+      "titleEn": "NIMA update available",
+      "bodyEn": "A newer NIMA version is available with fixes and stability improvements. Open the Update page to install it.",
+      "priority": "info",
+      "channels": [],
+      "minBuild": 0,
+      "maxBuild": 109,
+      "pinned": true,
+      "dismissible": false,
+      "enabled": true,
+      "actionLabel": "Perbarui",
+      "actionLabelEn": "Update",
+      "actionRoute": "/update",
+      "createdAt": "2026-12-21T09:18:26.458348Z",
+      "updatedAt": "2026-12-21T09:18:51.668703Z"
+    },
     {
       "id": "ann-20261211-pengumuman",
       "title": "📢 PENGUMUMAN PEMULIHAN LAYANAN ABSENSI",
