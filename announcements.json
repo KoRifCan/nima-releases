@@ -1,23 +1,10 @@
 {
   "schema": 1,
-  "revision": 119,
+  "revision": 120,
   "enabled": true,
-  "updatedAt": "2026-12-22T17:06:11.991580Z",
+  "updatedAt": "2026-12-22T17:06:18.809635Z",
   "updatedBy": "KoRifCan",
   "announcements": [
-    {
-      "id": "ann-20261222-pengumuman",
-      "title": "Test",
-      "body": "Yok Absen Yok Jangan Lupa 🤣",
-      "priority": "info",
-      "channels": [],
-      "minBuild": 0,
-      "pinned": true,
-      "dismissible": false,
-      "enabled": true,
-      "createdAt": "2026-12-22T17:05:39.274389Z",
-      "updatedAt": "2026-12-22T17:06:11.991568Z"
-    },
     {
       "id": "ann-20261211-pengumuman",
       "title": "📢 PENGUMUMAN PEMULIHAN LAYANAN ABSENSI",
