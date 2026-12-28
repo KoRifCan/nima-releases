@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 123,
+  "revision": 124,
   "enabled": true,
-  "updatedAt": "2026-12-28T07:22:56.400375Z",
+  "updatedAt": "2026-12-28T07:23:12.550958Z",
   "updatedBy": "KoRifCan",
   "announcements": [
     {
@@ -16,9 +16,9 @@
       "minBuild": 0,
       "pinned": true,
       "dismissible": false,
-      "enabled": false,
+      "enabled": true,
       "createdAt": "2026-12-28T07:20:58.271265Z",
-      "updatedAt": "2026-12-28T07:22:56.400365Z"
+      "updatedAt": "2026-12-28T07:23:12.550946Z"
     },
     {
       "id": "ann-20261211-pengumuman",
