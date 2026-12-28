@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "revision": 122,
+  "revision": 123,
   "enabled": true,
-  "updatedAt": "2026-12-24T15:20:44.119538Z",
+  "updatedAt": "2026-12-28T07:22:56.400375Z",
   "updatedBy": "KoRifCan",
   "announcements": [
+    {
+      "id": "ann-20261228-gangguan-layanan-nima",
+      "title": "📢 PENGUMUMAN GANGGUAN LAYANAN",
+      "body": "Yth. Seluruh Pengguna NIMA,\n\nKami informasikan bahwa saat ini sedang terjadi gangguan pada layanan NISA dan MAIA yang disebabkan oleh kendala pada sisi server, bukan berasal dari aplikasi NIMA.\n\nDengan demikian, gangguan yang terjadi bukan disebabkan oleh kerusakan atau kesalahan pada aplikasi NIMA.\n\nKami sedang memantau kondisi tersebut dan menunggu proses pemulihan layanan dari sisi server agar NISA dan MAIA dapat kembali beroperasi secara normal.\n\nKami mohon maaf atas ketidaknyamanan yang terjadi dan mengucapkan terima kasih atas pengertian serta kesabaran seluruh pengguna NIMA.\n\nSalam,\nTim NIMA",
+      "titleEn": "NIMA service disruption",
+      "bodyEn": "We are handling a disruption that prevents some data from loading. The technical team is working on it and this notice will be updated once service is restored. Please do not resubmit the same data.",
+      "priority": "critical",
+      "channels": [],
+      "minBuild": 0,
+      "pinned": true,
+      "dismissible": false,
+      "enabled": false,
+      "createdAt": "2026-12-28T07:20:58.271265Z",
+      "updatedAt": "2026-12-28T07:22:56.400365Z"
+    },
     {
       "id": "ann-20261211-pengumuman",
       "title": "📢 PENGUMUMAN PEMULIHAN LAYANAN ABSENSI",
